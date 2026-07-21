@@ -19,7 +19,7 @@ metadata:
     short: B
 assets:
   parts:
-  - {seq: 0, filename: KR6v0366_000-B.yaml, hash: 'sha256:3632d33949e60aa8de45f47d6bb7d1dde924fd5f2b136be80ad964a4d1b5b9f9'}
+  - {seq: 0, filename: KR6v0366_000-B.yaml, hash: 'sha256:aecfdc7befb31bc1e52a021502c0098cf6a216ca2dcef5ab70d7227ce5fc65a9'}
   - {seq: 1, filename: KR6v0366_001-B.yaml, hash: 'sha256:9ccc5d364f61d76099c8799239decb075e447281c656ff26735472f4ace57246'}
   - {seq: 2, filename: KR6v0366_002-B.yaml, hash: 'sha256:28e6e41df143c425764cfd1c263a4fef18be286fe6e4fdbb01a2020e0bab1966'}
   - {seq: 3, filename: KR6v0366_003-B.yaml, hash: 'sha256:4c104e66917ad7a53e444de7dda4722df6ab3ee37b55085aa1719094bfbb4662'}
@@ -45,7 +45,7 @@ assets:
   - {seq: 23, filename: KR6v0366_023-B.yaml, hash: 'sha256:aaf6a63d9d64f6c5a93fb0e01334bcddcaef3727c0fbd5d75c83bdf7cb414d22'}
   - {seq: 24, filename: KR6v0366_024-B.yaml, hash: 'sha256:919f5a40fb5f2d2c4a80dfbee07ada19df92c43c69f913ad3f84409d6eab0f3d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0366_000-B.markers.yaml, hash: 'sha256:b1c97b4a86257873590c293e6f379bfb11f649b1b7de3f4f8a190c6ce563c2d1'}
+  - {seq: 0, role: markers, filename: assets/KR6v0366_000-B.markers.yaml, hash: 'sha256:1a88fc91ef9d2e0e0fabca5838c320108adc92203c2db5f1186e5767ff57e48f'}
   - {seq: 1, role: markers, filename: assets/KR6v0366_001-B.markers.yaml, hash: 'sha256:1a8864f5e327cbaad60b8ff510354993a68df3a6c4013031e90c54ec305802c5'}
   - {seq: 2, role: markers, filename: assets/KR6v0366_002-B.markers.yaml, hash: 'sha256:054b78ab981aa1d6fa0f4d7651060c33b9418c189faa85cafb079461acf40810'}
   - {seq: 3, role: markers, filename: assets/KR6v0366_003-B.markers.yaml, hash: 'sha256:616d54f94217ecfa6e0acb9aa57e20f253f918505cfb73e9de7ec028c2c76ff4'}
@@ -75,7 +75,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0366_B_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -85,7 +85,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0366_B_000-mulu-2
     span:
-    - front
+    - body
     - 905
     - 905
   label: 本書譯例
@@ -661,4 +661,4 @@ table_of_contents:
   label: 後記
   type: mulu
   level: 1
-hash: sha256:48c8dd13c0fbcb9e324241101b9c67a17de4d96734f15266c47f4ca012100a60
+hash: sha256:59b7d7d3ffcb747cf78ef4cd238e7255ed50486042bc297bc6bbb7d19629fe9d
